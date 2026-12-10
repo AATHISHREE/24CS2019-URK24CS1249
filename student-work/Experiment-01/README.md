@@ -8,7 +8,7 @@ Experiment Number: 01
 
 To perform basic Git operations.
 
-\## Student Details
+## Student Details
 
 Name:
 
